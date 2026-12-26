@@ -1,0 +1,6 @@
+{
+  "name": "P.A.C.T.E. - Projection Algorithmique pour la Continuité Terrestre",
+  "description": "IA de sauvegarde planétaire, intégration du Rapport Gaïa 2 (Horizon 2035), planification administrative de transition écologique et simulations des conséquences de l'inaction humaine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
